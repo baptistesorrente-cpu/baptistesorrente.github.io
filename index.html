@@ -1,0 +1,54 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Warmup FC — 5-a-Side World Cup</title>
+  <meta name="description" content="Open your daily pack, pick your 5-a-side team, and go all the way to become World Champion." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+
+  <!-- ── HEADER ─────────────────────────────────────────────── -->
+  <header class="site-header">
+    <div class="header-inner">
+      <div class="header-logo">
+        <span class="logo-icon">⚽</span>
+        <span class="logo-text">Warmup FC</span>
+      </div>
+    </div>
+  </header>
+
+  <!-- ── GAME SECTION ──────────────────────────────────────── -->
+  <section class="game-section">
+    <div class="game-section-inner">
+
+      <div class="pack-heading">
+        <h1 class="pack-section-title">5-a-Side World Cup</h1>
+      </div>
+
+      <div id="game-area">
+        <div style="text-align:center;padding:40px;color:var(--muted)">Loading…</div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- ── FOOTER ─────────────────────────────────────────────── -->
+  <footer class="site-footer">
+    Warmup FC · <a href="https://warmupfc.beehiiv.com" target="_blank" rel="noopener">Subscribe to the newsletter</a>
+  </footer>
+
+  <!-- ── DEV RESET ─────────────────────────────────────────── -->
+  <button
+    id="dev-reset"
+    onclick="if(confirm('Reset all progress?')){resetAll();location.reload();}"
+  >Reset</button>
+
+  <script src="js/storage.js"></script>
+  <script src="js/data.js"></script>
+  <script src="js/game.js"></script>
+</body>
+</html>
